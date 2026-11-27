@@ -1,0 +1,24 @@
+{
+  "name": "DG Ausbau – Bau-Cockpit",
+  "short_name": "DG Ausbau",
+  "description": "Interaktive Offline-Arbeitsschritte für den Dachgeschossausbau",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f6f2",
+  "theme_color": "#123d39",
+  "lang": "de",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
